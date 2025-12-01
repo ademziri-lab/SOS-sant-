@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary_blue"
+    tools:context=".MenuActivity">
+
+    <!-- Header avec icône home -->
+    <LinearLayout
+        android:id="@+id/headerContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/homeIcon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:contentDescription="Home"
+            android:src="@drawable/ic_home"
+             />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+
+    <!-- Titre -->
+    <TextView
+        android:id="@+id/menuTitleTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/headerContainer"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:text="@string/sos_sante_title"
+        android:textColor="@color/white"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <!-- Container des boutons -->
+    <LinearLayout
+        android:id="@+id/buttonsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/menuTitleTextView"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="60dp"
+        android:layout_marginEnd="32dp"
+        android:orientation="vertical">
+
+        <!-- Bouton Hopital -->
+        <Button
+            android:id="@+id/hospitalButton"
+            style="@style/MenuButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp"
+            android:text="@string/hospital"
+            android:textSize="18sp" />
+
+        <!-- Bouton Pharmacie -->
+        <Button
+            android:id="@+id/pharmacyButton"
+            style="@style/MenuButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp"
+            android:text="@string/pharmacy"
+            android:textSize="18sp" />
+
+        <!-- Bouton Centre de santé -->
+        <Button
+            android:id="@+id/healthCenterButton"
+            style="@style/MenuButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp"
+            android:text="@string/health_center"
+            android:textSize="18sp" />
+
+        <!-- Bouton SOS -->
+        <Button
+            android:id="@+id/sosButton"
+            style="@style/SOSButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp"
+            android:text="@string/sos_button"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+</RelativeLayout>

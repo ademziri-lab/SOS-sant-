@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs principales de l'app SOS Santé -->
+    <color name="primary_blue">#00B4D8</color>
+    <color name="primary_blue_dark">#0096C7</color>
+    <color name="primary_blue_light">#90E0EF</color>
+
+    <!-- Couleurs de fond -->
+    <color name="background_white">#FFFFFF</color>
+    <color name="background_light_gray">#F5F5F5</color>
+
+    <!-- Couleurs de texte -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Couleurs pour les boutons -->
+    <color name="button_red">#FF3B30</color>
+    <color name="button_white">#FFFFFF</color>
+
+    <!-- Couleurs pour les marqueurs de carte -->
+    <color name="marker_hospital">#FF3B30</color>
+    <color name="marker_pharmacy">#34C759</color>
+    <color name="marker_health_center">#FF9500</color>
+
+    <!-- Couleurs système (ne pas supprimer) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

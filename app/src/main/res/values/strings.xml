@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SOS Santé</string>
+
+    <!-- Login Screen -->
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">sign up</string>
+
+    <!-- Menu Screen -->
+    <string name="sos_sante_title">SOS santé</string>
+    <string name="hospital">hopital</string>
+    <string name="pharmacy">pharmacie</string>
+    <string name="health_center">centre de santé</string>
+    <string name="sos_button">Button SOS</string>
+
+    <!-- Map Screen -->
+    <string name="map_title">Carte</string>
+    <string name="loading">Chargement...</string>
+    <string name="location_permission_required">Permission de localisation requise</string>
+
+    <!-- Messages -->
+    <string name="login_failed">Échec de connexion</string>
+    <string name="login_success">Connexion réussie</string>
+    <string name="empty_fields">Veuillez remplir tous les champs</string>
+</resources>
